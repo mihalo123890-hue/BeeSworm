@@ -1,0 +1,1 @@
+--[source unavailable] Workspace.NPCs.Science Bear.Science Bear.NinjaAnimation

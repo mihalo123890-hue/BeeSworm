@@ -1,0 +1,1 @@
+--[source unavailable] Workspace.NPCs.Black Bear.Black Bear.Animation

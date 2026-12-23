@@ -1,0 +1,1 @@
+--[source unavailable] Workspace.Wind Shrine Model.Chimes.Chime3.Script

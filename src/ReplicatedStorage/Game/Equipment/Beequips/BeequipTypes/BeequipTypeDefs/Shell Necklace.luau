@@ -1,0 +1,1 @@
+--[source unavailable] ReplicatedStorage.Game.Equipment.Beequips.BeequipTypes.BeequipTypeDefs.Shell Necklace

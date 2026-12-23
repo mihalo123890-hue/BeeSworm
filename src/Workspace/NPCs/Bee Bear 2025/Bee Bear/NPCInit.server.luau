@@ -1,0 +1,1 @@
+--[source unavailable] Workspace.NPCs.Bee Bear 2025.Bee Bear.NPCInit

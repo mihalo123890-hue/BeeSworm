@@ -1,0 +1,1 @@
+--[source unavailable] ReplicatedStorage.Client.Gui.Gui.LeaderboardsGui.LeaderboardsGui.LeaderboardsGui.LBSelectFrame.LBSelectScrollingFrame.PreventCanvasScrollX

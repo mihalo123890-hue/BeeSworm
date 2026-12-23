@@ -1,0 +1,1 @@
+--[source unavailable] ReplicatedStorage.Game.Combat.MonsterTypes.Golden Slime

@@ -1,0 +1,1 @@
+--[source unavailable] Workspace.NPCs.Stick Bug.Stick Bug.NPCInit

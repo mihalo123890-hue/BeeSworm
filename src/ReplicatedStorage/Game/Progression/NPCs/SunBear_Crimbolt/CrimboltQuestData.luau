@@ -1,0 +1,1 @@
+--[source unavailable] ReplicatedStorage.Game.Progression.NPCs.SunBear_Crimbolt.CrimboltQuestData

@@ -1,0 +1,1 @@
+--[source unavailable] ReplicatedStorage.Game.Progression.Quests.Quests.Skirmish With Scorpions

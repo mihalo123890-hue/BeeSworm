@@ -1,0 +1,1 @@
+--[source unavailable] Workspace.NPCs.Panda Bear.Panda Bear.NinjaAnimation

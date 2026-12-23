@@ -1,0 +1,18 @@
+--[decompiled]
+-- Script path: game:GetService("ReplicatedStorage").CmdrClient.Types.JSON
+-- Decompile time: 0.19 ms
+
+local HttpService = game:GetService("HttpService")
+return function(a1) -- Line: 3; upvalues: HttpService (val)
+    a1:RegisterType(
+        "json",
+        {
+            Validate = function(a1) -- Line: 5; upvalues: HttpService (upval)
+                return pcall(HttpService.JSONDecode, HttpService, a1)
+            end,
+            Parse = function(a1) -- Line: 9; upvalues: HttpService (upval)
+                return HttpService:JSONDecode(a1)
+            end,
+        }
+    )
+end

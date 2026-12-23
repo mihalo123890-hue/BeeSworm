@@ -1,0 +1,1 @@
+--[source unavailable] ReplicatedStorage.Game.WorldAndToys.GateRequirements.Elite Red HQ Gate

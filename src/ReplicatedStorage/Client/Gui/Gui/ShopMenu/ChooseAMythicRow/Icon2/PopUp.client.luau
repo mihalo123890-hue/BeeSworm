@@ -1,0 +1,1 @@
+--[source unavailable] ReplicatedStorage.Client.Gui.Gui.ShopMenu.ChooseAMythicRow.Icon2.PopUp

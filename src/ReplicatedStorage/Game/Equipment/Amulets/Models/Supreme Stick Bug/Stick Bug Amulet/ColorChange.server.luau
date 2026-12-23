@@ -1,0 +1,1 @@
+--[source unavailable] ReplicatedStorage.Game.Equipment.Amulets.Models.Supreme Stick Bug.Stick Bug Amulet.ColorChange

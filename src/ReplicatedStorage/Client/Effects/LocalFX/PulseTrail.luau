@@ -1,0 +1,1 @@
+--[source unavailable] ReplicatedStorage.Client.Effects.LocalFX.PulseTrail

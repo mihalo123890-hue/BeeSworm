@@ -1,0 +1,1 @@
+--[source unavailable] ReplicatedStorage.Game.Cosmetics.BeesmasDecorations2020.BeesmasAfterModels.NymphsAfter.Festive Nymph.Animation

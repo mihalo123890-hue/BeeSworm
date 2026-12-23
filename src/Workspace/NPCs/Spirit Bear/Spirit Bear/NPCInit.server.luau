@@ -1,0 +1,1 @@
+--[source unavailable] Workspace.NPCs.Spirit Bear.Spirit Bear.NPCInit
